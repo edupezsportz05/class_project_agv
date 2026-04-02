@@ -1,0 +1,13 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/hecker/nav2_ws/install/dwb_msgs/lib/python3.12/site-packages",
+        "/home/hecker/nav2_ws/install/nav_2d_msgs/lib/python3.12/site-packages",
+        "/home/hecker/nav2_ws/install/nav2_loopback_sim/lib/python3.12/site-packages",
+        "/home/hecker/nav2_ws/install/nav2_simple_commander/lib/python3.12/site-packages",
+        "/home/hecker/nav2_ws/install/nav2_msgs/lib/python3.12/site-packages",
+        "/home/hecker/nav2_ws/install/nav2_common/lib/python3.12/site-packages",
+        "/home/hecker/nav2_ws/install/gaz_sim/lib/python3.12/site-packages",
+        "/home/hecker/nav2_ws/install/cartographer_config/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ]
+}
